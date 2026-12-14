@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.UltraFastHandTracking" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#22D3EE</item>
+        <item name="colorOnPrimary">#06202A</item>
+        <item name="colorSecondary">#FB923C</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:windowBackground">#0B0F14</item>
+        <item name="android:statusBarColor">#0B0F14</item>
+        <item name="android:navigationBarColor">#0B0F14</item>
+    </style>
+</resources>
